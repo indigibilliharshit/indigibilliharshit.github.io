@@ -61,10 +61,11 @@ Indigibilli Harshit has three hackathon wins: first place at the IBM ICE Ideatho
 
 ## Case studies
 
+- [RHPA: Roadkill Hotspots and Policy Advocacy](https://indigibilliharshit.github.io/work/rhpa): RHPA uses DenseNet, ResNet and YOLOv5xu with IoT to detect animals on high-risk roads and alert drivers. First at IBM ICE Ideathon 2025, in IEEE Xplore.
+- [RF fingerprinting with deep learning (RFFI)](https://indigibilliharshit.github.io/work/rf-fingerprinting): Indigibilli Harshit collected 70+ GB of RF data with software defined radio and GNU Radio, then trained deep learning models for RF fingerprint identification.
+- [CampFire: real-time team chat and calls](https://indigibilliharshit.github.io/work/campfire): CampFire is the internal chat and calls app of The Social Ants, built by Indigibilli Harshit with FastAPI, PostgreSQL, Socket.IO, LiveKit and React.
 - [GeoTwin 4D: a geospatial digital twin by EarthSense Labs](https://indigibilliharshit.github.io/work/digital-twin-platform): GeoTwin 4D is EarthSense Labs' geospatial intelligence platform for critical infrastructure. Indigibilli Harshit is a full-stack engineer on its core team.
 - [IPED precipitation dashboard](https://indigibilliharshit.github.io/work/iped-dashboard): A FastAPI and React (TypeScript) dashboard by Indigibilli Harshit for exploring 32 years of daily gridded rainfall from the Indian Precipitation Ensemble Dataset.
-- [RF fingerprinting with deep learning (RFFI)](https://indigibilliharshit.github.io/work/rf-fingerprinting): Indigibilli Harshit collected 70+ GB of RF data with software defined radio and GNU Radio, then trained deep learning models for RF fingerprint identification.
-- [RHPA: Roadkill Hotspots and Policy Advocacy](https://indigibilliharshit.github.io/work/rhpa): RHPA uses DenseNet, ResNet and YOLOv5xu with IoT to detect animals on high-risk roads and alert drivers. First at IBM ICE Ideathon 2025, in IEEE Xplore.
 - [Eco-Yatra](https://indigibilliharshit.github.io/work/eco-yatra): Eco-Yatra tracks carbon emissions and suggests eco-friendly routes with ML and data analytics. First place, Sustainable Cities theme, WATCH Hackathon 2024.
 - [Land cover classification, Delhi-NCR](https://indigibilliharshit.github.io/work/land-cover-delhi-ncr): An end-to-end land cover pipeline for Delhi-NCR by Indigibilli Harshit, with grid generation, ESA WorldCover labels, ResNet18 classification and an interactive map.
 - [Data-driven drug discovery demo](https://indigibilliharshit.github.io/work/drug-discovery-demo): A technical paper on how ML and big data can speed up drug discovery, with an ML prototype demo. Runner-up, IBM ICE Technical Paper Presentation 2024.
