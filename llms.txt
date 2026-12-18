@@ -71,6 +71,7 @@ Indigibilli Harshit has three hackathon wins: first place at the IBM ICE Ideatho
 
 ## Journal
 
+- [Walking the GeoSmart India 2026 expo](https://indigibilliharshit.github.io/journal/geosmart-india-2026): Indigibilli Harshit at GeoSmart India 2026, Bharat Mandapam, New Delhi: walking the geospatial expo and talking to teams from Esri India, GMR Geokno and more.
 - [Presenting GeoTwin 4D at IIT Delhi Open House 2026](https://indigibilliharshit.github.io/journal/iit-delhi-open-house-2026): Indigibilli Harshit presented GeoTwin 4D, EarthSense Labs' AI-powered digital twin, and InfraShift, its InSAR monitoring tool, at IIT Delhi Open House 2026.
 - [The POC that became six months at IIT Delhi](https://indigibilliharshit.github.io/journal/poc-to-iit-delhi): How a proof of concept became a six-month internship at HydroSense Lab, IIT Delhi, and the viral post where Prof. Manabendra Saharia praised a non-IIT intern.
 - [From a roadside question to IEEE Xplore](https://indigibilliharshit.github.io/journal/roadside-question-to-ieee): The story behind RHPA, an AI and IoT system for preventing wildlife road accidents, published in IEEE Xplore at ESIC 2026.
